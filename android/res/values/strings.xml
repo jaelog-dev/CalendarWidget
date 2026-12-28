@@ -1,0 +1,7 @@
+<resources>
+  <string name="app_name">캘린더 위젯</string>
+  <string name="widget_name">캘린더 위젯 (4×4)</string>
+  <string name="widget_desc">구글·네이버 연동 뉴모피즘 월간 캘린더 위젯</string>
+  <string name="mini_widget_name">캘린더 위젯 (2×2)</string>
+  <string name="mini_widget_desc">일정 바 없이 달력만 표시하는 2×2 캘린더 위젯</string>
+</resources>

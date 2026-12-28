@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+  <!-- Background card -->
+  <path
+      android:fillColor="#F2F4F7"
+      android:pathData="M24,8 L84,8 C92.84,8 100,15.16 100,24 L100,84 C100,92.84 92.84,100 84,100 L24,100 C15.16,100 8,92.84 8,84 L8,24 C8,15.16 15.16,8 24,8 Z"/>
+  <!-- Top coral accent bar -->
+  <path
+      android:fillColor="#E05A3A"
+      android:pathData="M24,8 L84,8 C92.84,8 100,15.16 100,24 L100,32 L8,32 L8,24 C8,15.16 15.16,8 24,8 Z"/>
+  <!-- Inset calendar well -->
+  <path
+      android:fillColor="#E6EBF1"
+      android:pathData="M22,40 L86,40 C90.42,40 94,43.58 94,48 L94,86 C94,90.42 90.42,94 86,94 L22,94 C17.58,94 14,90.42 14,86 L14,48 C14,43.58 17.58,40 22,40 Z"/>
+  <!-- Calendar dots -->
+  <path android:fillColor="#2D3442" android:pathData="M30,54 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0"/>
+  <path android:fillColor="#2D3442" android:pathData="M54,54 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0"/>
+  <path android:fillColor="#2D3442" android:pathData="M78,54 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0"/>
+  <path android:fillColor="#2D3442" android:pathData="M30,74 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0"/>
+  <!-- Selected pill -->
+  <path
+      android:fillColor="#FFFFFF"
+      android:pathData="M50,65 L58,65 C62.42,65 66,68.58 66,73 L66,75 C66,79.42 62.42,83 58,83 L50,83 C45.58,83 42,79.42 42,75 L42,73 C42,68.58 45.58,65 50,65 Z"/>
+  <path android:fillColor="#E05A3A" android:pathData="M54,74 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/>
+  <path android:fillColor="#47B2F7" android:pathData="M78,74 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0"/>
+</vector>

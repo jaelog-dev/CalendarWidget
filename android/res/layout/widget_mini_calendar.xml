@@ -1,0 +1,18 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingLeft="8.5dp"
+    android:paddingRight="8.5dp"
+    android:paddingTop="10dp"
+    android:paddingBottom="7dp">
+
+  <!-- Full neumorphic mini calendar canvas rendered by WidgetRenderer.renderMini -->
+  <!-- Tapping anywhere on the 2x2 widget opens the calendar app -->
+  <ImageView
+      android:id="@+id/widget_canvas"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:scaleType="fitXY"
+      android:contentDescription="@string/mini_widget_name"/>
+
+</FrameLayout>

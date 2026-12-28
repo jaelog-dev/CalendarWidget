@@ -1,0 +1,22 @@
+# build output
+release/
+*.apk
+*.idsig
+*.aab
+
+# signing material must never be committed
+*.p12
+*.jks
+*.keystore
+*.pass
+keystore/
+
+# private to the author
+android/variants/*
+!android/variants/public/
+README.personal.md
+build.local.sh
+
+.DS_Store
+.idea/
+.vscode/
