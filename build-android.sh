@@ -84,7 +84,7 @@ while IFS= read -r f; do class_files+=("$f"); done < <(find "$o/classes" -name '
 VERSION_NAME=$(grep -oE 'android:versionName="[^"]+"' android/AndroidManifest.xml | head -n1 | cut -d'"' -f2)
 SUFFIX=""
 [ "$VARIANT" = public ] || SUFFIX="-$VARIANT"
-OUT_APK="release/MuseCalendar-${VERSION_NAME}${SUFFIX}.apk"
+OUT_APK="release/CalendarWidget-${VERSION_NAME}${SUFFIX}.apk"
 "$ANDROID_TOOLS/apksigner" sign \
   --ks "$KEY_FILE" \
   --ks-key-alias musecalendar \

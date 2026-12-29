@@ -1,4 +1,4 @@
-# 캘린더 위젯 (MuseCalendar)
+# 캘린더 위젯 (Calendar Widget)
 
 구글 캘린더와 네이버 캘린더 일정을 한 달력에서 보는 Android 홈 화면 위젯입니다. 무료이고 광고가 없습니다.
 
